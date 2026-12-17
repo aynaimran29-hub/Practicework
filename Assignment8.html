@@ -1,0 +1,82 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+  .box {
+    position: relative;   
+    width: 360px;
+  }
+
+  .box img {
+    width: 100%;
+    display: block;
+    max-height: 800px;
+    
+  }
+  .tabs {
+    position: absolute;
+    top: 10px;
+    left: 0;
+    width: 100%;
+    text-align: center;
+    color: whitesmoke;
+    margin: 0;
+    justify-content: right;
+  }
+
+  .actions {
+    position: absolute;
+    right: 10px;
+    top: 30%;                  
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+  }
+
+  .btn {
+    text-align: center;
+    color: white;
+    font-size: 13px;
+    font-weight: bold;
+  }
+
+  
+  .navbar{
+    position: absolute;
+    bottom:0 ;
+    left: 0;
+    width: 100%;
+    height: 60px;
+    background:burlywood;
+    display:flex;
+    justify-content: space-between;
+    font-size:15PX;
+  }
+</style>
+</head>
+
+<body>
+  <div class="box">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrpTRw8bvCAnP-DYNRIeNW3Txy0qqrrOXQkmIgBtTp1w&s=1.jpg">
+
+    <h2 class="tabs">Explore Followings Foryou</h2>
+
+    <div class="actions">
+      <div class="btn">👤ID</div>
+      <div class="btn">❤️Like</div>
+      <div class="btn">💬Comment</div>
+       <div class="btn">🔖 Save</div>
+      <div class="btn">➦Share</div>
+      </div>
+      <div class="navbar">
+      <ul class="home">home</ul>
+      <ul class="friends">friends</ul>
+      <ul class="+">+</ul>
+      <ul class="inbox">Inbox</ul>
+      <ul class="profile">Profile</ul>
+      </div>
+</div>
+</body>
+</html>
+

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+  let currency0="usd";
+  let currency1="french";
+  let currency2="euro";
+  
+  let amount=prompt("enter amount");
+  let currency=prompt("enter currency name").toLowerCase();
+  let result;
+  if(currency=="usd")
+{
+result=amount/280;
+}
+
+else if(currency=="euro") {
+ result=amount/300
+}
+else if(currency="french") {
+    result=amount/100
+}
+else{
+    result="invalid currency"
+}
+console.log("pkr amounct",amount);
+console.log("pkr currency",currency);
+console.log("Amount converted:",result);
+</script>
+</body>
+</html>
+
